@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Privacy Policy · sysCleanBot</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#263e56;background:#f5f9fd;font:17px/1.65 system-ui,sans-serif}
+header{background:linear-gradient(115deg,#f1faff,#d1edff);border-bottom:1px solid #c6e4f8}
+.wrap,main,footer{width:min(92%,780px);margin:auto}
+.wrap{padding:36px 0 46px;position:relative}
+.brand{font-weight:800;font-size:23px;letter-spacing:-.8px;color:#0c3458}
+span,a{color:#0669b5}
+h1,h2{color:#092b50;line-height:1.2}
+h1{font-size:clamp(33px,6vw,55px);letter-spacing:-.045em;margin:30px 0 8px}
+time,footer{font-size:14px;color:#465f78}
+svg{position:absolute;right:3%;top:15%;width:21%;max-height:70%}
+main{padding:32px 0 0}
+.intro{font-size:19px;margin:0 0 30px}
+section{background:white;border:1px solid #dce7f0;border-radius:20px;padding:0 clamp(18px,4vw,38px);counter-reset:item}
+article{padding:26px 0;counter-increment:item}
+article+article{border-top:1px solid #e0ebf4}
+h2{margin:0;font-size:21px;letter-spacing:-.02em}
+h2:before{content:counter(item,decimal-leading-zero);color:#086db7;font-size:14px;margin-right:13px;vertical-align:2px}
+p{margin:10px 0 0}
+footer{padding:24px 0 44px}
+a{text-underline-offset:3px}
+@media(max-width:560px){svg{top:15px;width:64px;right:0}.wrap{padding:24px 0}body{font-size:16px}.intro{font-size:17px}h2{font-size:19px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand">sys<span>Clean</span>Bot</div>
+<svg viewBox="0 0 160 160" aria-hidden="true">
+<defs><linearGradient id="b" x2="0" y2="1"><stop stop-color="#22b8ff"/><stop offset="1" stop-color="#0059c0"/></linearGradient></defs>
+<path d="M80 10Q110 28 138 31V69Q138 122 80 149Q22 122 22 69V31Q50 28 80 10" fill="url(#b)" stroke="white" stroke-width="6"/>
+<path d="M63 75V61a17 17 0 0 1 34 0v14" fill="none" stroke="white" stroke-width="8"/>
+<rect x="51" y="69" width="58" height="42" rx="9" fill="white"/>
+<circle cx="80" cy="86" r="6" fill="#0969be"/><path d="M80 87v10" stroke="#0969be" stroke-width="6" stroke-linecap="round"/>
+<path fill="#048ee9" d="M17 3Q18 17 31 18Q18 19 17 33Q16 19 3 18Q16 17 17 3M138 102Q139 119 155 120Q139 121 138 138Q137 121 121 120Q137 119 138 102"/>
+</svg>
+<h1>Privacy Policy</h1>
+<time datetime="2026-12-23">Last updated December 23, 2026</time>
+</div></header>
+<main>
+<p class="intro">sysCleanBot removes service notices from Telegram groups, such as join and leave notifications. It leaves regular messages, photos and videos in place.</p>
+<section aria-label="Privacy details">
+<article><h2>What the bot receives</h2>
+<p>As a group administrator, the bot can receive ordinary messages as well as service notices. Telegram updates may include message content, sender details, chat IDs and message IDs.</p>
+<p>The bot checks for service fields in group and supergroup updates. It uses the chat and message IDs to ask Telegram to delete supported notices. It does not analyze conversations or act on private chats or channel posts.</p></article>
+<article><h2>What the bot stores</h2>
+<p>The bot has no database. It does not save message text, media, chat histories or contact lists. It does not build user profiles, track activity or compile user statistics.</p></article>
+<article><h2>When a deletion fails</h2>
+<p>For troubleshooting, the bot may log the chat ID, message ID, type of service notice, error code, error description and retry interval. The bot does not include the original message text in these logs.</p>
+<p>Telegram Serverless manages log retention. We have not verified the exact retention period.</p></article>
+<article><h2>Where data is processed</h2>
+<p>sysCleanBot runs on Telegram Serverless and uses the Telegram Bot API. It does not sell data or send updates to outside services. It uses no advertising or analytics tools.</p>
+<p>For details about Telegram’s own processing, see the <a href="https://telegram.org/privacy">Telegram Privacy Policy</a>.</p></article>
+<article><h2>Group permissions</h2>
+<p>Group administrators can revoke the bot’s permission to delete messages at any time. To stop the bot from receiving new group messages, remove it from the group.</p></article>
+<article><h2>Visits to this page</h2>
+<p>GitHub Pages hosts this website. GitHub logs visitors’ IP addresses for security. This page uses no tracking scripts. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p></article>
+</section>
+</main>
+<footer>We will publish any changes to this policy here and update the date above.</footer>
+</body></html>
